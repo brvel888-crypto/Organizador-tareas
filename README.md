@@ -85,6 +85,14 @@ Durante el desarrollo se utilizó un asistente de IA como **herramienta de apoyo
 
 **Mi aportación:** revisé y comprendí cada bloque de código, lo probé en distintos navegadores y dispositivos, hice ajustes de diseño y funcionalidad, y soy capaz de explicar y modificar cualquier parte del proyecto. Las decisiones finales y la validación fueron responsabilidad del autor.
 
-## 👤 Autor
+## ## 🌐 Enlaces del proyecto
 
-**Bruno Velasco Bautista** — Proyecto Final de Desarrollo Web GitHub: [@](https://github.com/TU-USUARIO)brvel888-crypto
+\- \*\*Sitio web:\*\* \[https://brvel888-crypto.github.io/Organizador-tareas/\](https://brvel888-crypto.github.io/Organizador-tareas/)
+
+\- \*\*Repositorio de código:\*\* \[https://github.com/brvel888-crypto/Organizador-tareas\](https://github.com/brvel888-crypto/Organizador-tareas)
+
+##  Autor
+
+\*\*Bruno Velasco Bautista\*\* — Proyecto Final de Desarrollo Web  
+
+GitHub: \[@brvel888-crypto\](https://github.com/brvel888-crypto)
